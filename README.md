@@ -1,6 +1,6 @@
-# 202037696_Grupo11 — Tarea 5
+# 202037696_Grupo11 
 
-**Lenguajes Interpretados · UNAD · Escenario 1**
+**Lenguajes Interpretados Escenario 1**
 
 Proyecto académico de simulación para la Tarea 5 (integración modular y
 normalización PEP 8). Reúne los módulos de las Tareas 2 y 3 del Líder de
